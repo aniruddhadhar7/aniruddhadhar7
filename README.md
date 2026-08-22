@@ -9,7 +9,7 @@
 <h1 align="center">Hi there 👋 I'm Aniruddha Dhar</h1>
 
 <h3 align="center">
-🚀 Aspiring Software Developer • Full Stack Developer • Problem Solver
+ Aspiring Software Developer • Full Stack Developer • Problem Solver
 </h3>
 
 <p align="center">
@@ -30,15 +30,15 @@ Passionate about building scalable web applications, writing clean code, and con
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 Final Year **B.Tech in Computer Science & Engineering** at Narula Institute of Technology
-- 📍 West Bengal, India
-- 🌐 **Live Portfolio**: [portfolio-indol-eta-32.vercel.app](https://portfolio-indol-eta-32.vercel.app/)
-- 💻 Passionate about **Software Engineering** & **Full Stack Web Development**
-- 🌱 Currently improving my skills in **Data Structures & Algorithms (DSA)**, **React.js**, **Django**, and **System Design**
-- 🎯 Actively seeking **Software Development Engineering (SDE)** roles & internships
-- ⚡ I enjoy building real-world projects that solve practical, everyday problems.
+-  Final Year **B.Tech in Computer Science & Engineering** at Narula Institute of Technology
+-  West Bengal, India
+-  **Live Portfolio**: [portfolio-indol-eta-32.vercel.app](https://portfolio-indol-eta-32.vercel.app/)
+-  Passionate about **Software Engineering** & **Full Stack Web Development**
+-  Currently improving my skills in **Data Structures & Algorithms (DSA)**, **React.js**, **Django**, and **System Design**
+-  Actively seeking **Software Development Engineering (SDE)** roles & internships
+-  I enjoy building real-world projects that solve practical, everyday problems.
 
 ---
 
@@ -46,12 +46,11 @@ Passionate about building scalable web applications, writing clean code, and con
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **🍔 Swad Food Delivery** | Responsive online food ordering and restaurant search web application with custom UI. | MERN Stack, Tailwind CSS | [🌐 Live Demo](https://swad-food-delivery.vercel.app/) • [💻 GitHub](https://github.com/aniruddhadhar7/Swad-Food-Delivery) |
-| **💼 Developer Portfolio** | Personal developer portfolio showcasing projects, skills, certifications, and experience. | React.js, Vite, CSS3 | [🌐 Live Demo](https://portfolio-indol-eta-32.vercel.app/) • [💻 GitHub](https://github.com/aniruddhadhar7/Portfolio) |
-| **🤖 AiVa Chatbot** | AI-powered interactive chatbot application featuring a customized console interface. | React.js, OpenRouter API, JS | [🌐 Live Demo](https://anychat-ai.vercel.app/) |
-| **🍼 SMART-HYDRATE** | **Patent Filed** (App No: 202631032874). Intelligent bottle for goal-oriented hydration and health parameter tracking. | IoT, Embedded Systems, Web | — |
-| **💼 Online Job Portal** | Role-based online job portal featuring recruiter, candidate, and admin dashboards. | Django, HTML, CSS, JS | — |
-| **📝 ExamDeskPro Portal** | Desktop-based online examination portal featuring timed assessments and automated result management. | JavaFX, MySQL | — |
+| ** Swad Food Delivery** | Responsive online food ordering and restaurant search web application with custom UI. | MERN Stack, Tailwind CSS | [🌐 Live Demo](https://swad-food-delivery.vercel.app/) • [💻 GitHub](https://github.com/aniruddhadhar7/Swad-Food-Delivery) |
+| ** Developer Portfolio** | Personal developer portfolio showcasing projects, skills, certifications, and experience. | React.js, Vite, CSS3 | [🌐 Live Demo](https://portfolio-indol-eta-32.vercel.app/) • [💻 GitHub](https://github.com/aniruddhadhar7/Portfolio) |
+| ** AiVa Chatbot** | AI-powered interactive chatbot application featuring a customized console interface. | React.js, OpenRouter API, JS | [🌐 Live Demo](https://anychat-ai.vercel.app/) |
+| ** SMART-HYDRATE** | **Patent Filed** (App No: 202631032874). Intelligent bottle for goal-oriented hydration and health parameter tracking. | IoT, Embedded Systems, Web | — |
+| ** Online Job Portal** | Role-based online job portal featuring recruiter, candidate, and admin dashboards. | Django, HTML, CSS, JS | — |
 
 ---
 
